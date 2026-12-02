@@ -133,5 +133,3 @@ Currently improving my frontend development skills through Rebase Code Camp.
 **Personal Motto:** Disability is not inability.
 
 Based in Cameroon.
-
-# Morent-Car-Rental
