@@ -321,10 +321,10 @@
                       name="dropoff_city"
                       class="form-field-control"
                     >
-                      <option value="">Select your city</option>
-                      <option value="semarang">Kota Semarang</option>
-                      <option value="jakarta">Jakarta</option>
-                      <option value="surabaya">Surabaya</option>
+                      <option value="">Select drop-off city</option>
+                      <option value="bandung">Bandung</option>
+                      <option value="yogyakarta">Yogyakarta</option>
+                      <option value="bali">Denpasar Bali</option>
                     </select>
                   </div>
                   <div class="form-field">
@@ -336,9 +336,9 @@
                       name="dropoff_date"
                       class="form-field-control"
                     >
-                      <option value="">Select your date</option>
-                      <option value="2026-07-21">21 July 2026</option>
-                      <option value="2026-07-22">22 July 2026</option>
+                      <option value="">Select drop-off date</option>
+                      <option value="2022-07-21">21 July 2022</option>
+                      <option value="2022-07-22">22 July 2022</option>
                     </select>
                   </div>
                   <div class="form-field">
@@ -350,9 +350,9 @@
                       name="dropoff_time"
                       class="form-field-control"
                     >
-                      <option value="">Select your time</option>
-                      <option value="01:00">01.00</option>
-                      <option value="10:00">10.00</option>
+                      <option value="">Select drop-off time</option>
+                      <option value="09:00">09.00</option>
+                      <option value="11:00">11.00</option>
                     </select>
                   </div>
                 </div>
@@ -449,10 +449,11 @@
                   </div>
                 </div>
 
-                <div class="payment-method-box">
+                <div id="pm-paypal" class="payment-method-box">
                   <div class="payment-method-head">
-                    <label class="payment-method-radio">
+                    <label for="pay-paypal" class="payment-method-radio">
                       <input
+                        id="pay-paypal"
                         type="radio"
                         name="payment_method"
                         value="paypal"
@@ -468,10 +469,11 @@
                   </div>
                 </div>
 
-                <div class="payment-method-box">
+                <div id="pm-bitcoin" class="payment-method-box">
                   <div class="payment-method-head">
-                    <label class="payment-method-radio">
+                    <label for="pay-bitcoin" class="payment-method-radio">
                       <input
+                        id="pay-bitcoin"
                         type="radio"
                         name="payment_method"
                         value="bitcoin"
@@ -570,13 +572,11 @@
                 <div>
                   <h3 class="summary-car-name">Nissan GT - R</h3>
                   <div class="rating-row">
-                    <div class="stars" aria-label="4 out of 5 stars">
-                      <img src="assets/icons/star-filled.svg" alt="" />
-                      <img src="assets/icons/star-filled.svg" alt="" />
-                      <img src="assets/icons/star-filled.svg" alt="" />
-                      <img src="assets/icons/star-filled.svg" alt="" />
-                      <img src="assets/icons/star-empty.svg" alt="" />
-                    </div>
+                    <span
+                      class="stars stars-4"
+                      role="img"
+                      aria-label="4 out of 5 stars"
+                    ></span>
                     <span class="rating-count">440+ Reviewer</span>
                   </div>
                 </div>

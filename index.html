@@ -272,10 +272,10 @@
                   >Locations</label
                 >
                 <select id="home-dropoff-location" class="booking-field-select">
-                  <option value="">Select your city</option>
-                  <option value="semarang">Kota Semarang</option>
-                  <option value="jakarta">Jakarta</option>
+                  <option value="">Select drop-off city</option>
                   <option value="bandung">Bandung</option>
+                  <option value="yogyakarta">Yogyakarta</option>
+                  <option value="bali">Denpasar Bali</option>
                 </select>
               </div>
               <div class="booking-field">
@@ -283,9 +283,10 @@
                   >Date</label
                 >
                 <select id="home-dropoff-date" class="booking-field-select">
-                  <option value="">Select your date</option>
-                  <option value="2026-07-21">21 July 2026</option>
-                  <option value="2026-07-22">22 July 2026</option>
+                  <option value="">Select drop-off date</option>
+                  <option value="2022-07-21">21 July 2022</option>
+                  <option value="2022-07-22">22 July 2022</option>
+                  <option value="2022-07-23">23 July 2022</option>
                 </select>
               </div>
               <div class="booking-field">
@@ -293,9 +294,10 @@
                   >Time</label
                 >
                 <select id="home-dropoff-time" class="booking-field-select">
-                  <option value="">Select your time</option>
-                  <option value="01:00">01.00</option>
-                  <option value="10:00">10.00</option>
+                  <option value="">Select drop-off time</option>
+                  <option value="09:00">09.00</option>
+                  <option value="11:00">11.00</option>
+                  <option value="14:00">14.00</option>
                 </select>
               </div>
             </div>
@@ -313,188 +315,200 @@
 
           <div class="car-grid car-grid-popular-mobile car-grid-4col">
             <!-- Card 1: Koenigsegg -->
-            <article class="car-card">
+            <article id="card-home-1" class="car-card">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">Koenigsegg</a>
+                  <a href="detail.html?car=home-1" class="car-card-title"
+                    >Koenigsegg</a
+                  >
                   <span class="car-card-type">Sport</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite Koenigsegg">
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-1"
+                  class="heart-toggle"
+                  aria-label="Favorite Koenigsegg"
+                >
+                  <input id="fav-home-1" type="checkbox" checked />
+                  <span id="heart-ico-home-1" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-1"
+                  class="car-card-media"
+                  id="media-home-1"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-koenigsegg.png"
                     alt="Koenigsegg Sport car"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />90L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />2 People</span
-                  >
+                <div id="specs-home-1" class="car-card-specs">
+                  <span class="car-spec spec-gas">90L</span>
+                  <span id="gear-1" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">2 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-1" class="car-card-footer">
+                <div id="price-home-1" class="car-price">
                   <div>
-                    <span class="car-price-current">$99.00/</span>
+                    <span id="pcur-1" class="car-price-current">$99.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-1" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 2: Nissan GT-R -->
-            <article class="car-card">
+            <article id="card-home-2" class="car-card">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">Nissan GT - R</a>
+                  <a href="detail.html?car=home-2" class="car-card-title"
+                    >Nissan GT - R</a
+                  >
                   <span class="car-card-type">Sport</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite Nissan GT-R">
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-2"
+                  class="heart-toggle"
+                  aria-label="Favorite Nissan GT-R"
+                >
+                  <input id="fav-home-2" type="checkbox" />
+                  <span id="heart-ico-home-2" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-2"
+                  class="car-card-media"
+                  id="media-home-2"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-nissan-gtr.png"
                     alt="Nissan GT-R Sport car"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />2 People</span
-                  >
+                <div id="specs-home-2" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-2" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">2 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-2" class="car-card-footer">
+                <div id="price-home-2" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-2" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
-                  <span class="car-price-old">$100.00</span>
+                  <span id="old-home-2" class="car-price-old">$100.00</span>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-2" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 3: Rolls-Royce -->
-            <article class="car-card">
+            <article id="card-home-3" class="car-card">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">Rolls - Royce</a>
+                  <a href="detail.html?car=home-3" class="car-card-title"
+                    >Rolls - Royce</a
+                  >
                   <span class="car-card-type">Sedan</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite Rolls-Royce">
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-3"
+                  class="heart-toggle"
+                  aria-label="Favorite Rolls-Royce"
+                >
+                  <input id="fav-home-3" type="checkbox" checked />
+                  <span id="heart-ico-home-3" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-3"
+                  class="car-card-media"
+                  id="media-home-3"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-rolls-royce.png"
                     alt="Rolls-Royce luxury sedan"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />70L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />4 People</span
-                  >
+                <div id="specs-home-3" class="car-card-specs">
+                  <span class="car-spec spec-gas">70L</span>
+                  <span id="gear-3" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">4 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-3" class="car-card-footer">
+                <div id="price-home-3" class="car-price">
                   <div>
-                    <span class="car-price-current">$96.00/</span>
+                    <span id="pcur-3" class="car-price-current">$96.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-3" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 4: Nissan GT-R -->
-            <article class="car-card">
+            <article id="card-home-4" class="car-card">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">Nissan GT - R</a>
+                  <a href="detail.html?car=home-4" class="car-card-title"
+                    >Nissan GT - R</a
+                  >
                   <span class="car-card-type">Sport</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite Nissan GT-R">
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-4"
+                  class="heart-toggle"
+                  aria-label="Favorite Nissan GT-R"
+                >
+                  <input id="fav-home-4" type="checkbox" />
+                  <span id="heart-ico-home-4" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-4"
+                  class="car-card-media"
+                  id="media-home-4"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-nissan-gtr.png"
-                    alt="Nissan GT-R Sport car"
+                    alt="Nissan GT-R Sport car exterior view"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />2 People</span
-                  >
+                <div id="specs-home-4" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-4" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">2 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-4" class="car-card-footer">
+                <div id="price-home-4" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-4" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
-                  <span class="car-price-old">$100.00</span>
+                  <span id="old-home-4" class="car-price-old">$100.00</span>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-4" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
           </div>
@@ -510,382 +524,396 @@
 
           <div class="car-grid car-grid-4col">
             <!-- Card 5: All New Rush -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-5" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">All New Rush</a>
+                  <a href="detail.html?car=home-5" class="car-card-title"
+                    >All New Rush</a
+                  >
                   <span class="car-card-type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite All New Rush">
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-5"
+                  class="heart-toggle"
+                  aria-label="Favorite All New Rush"
+                >
+                  <input id="fav-home-5" type="checkbox" />
+                  <span id="heart-ico-home-5" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-5"
+                  class="car-card-media"
+                  id="media-home-5"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-suv-bronze.png"
                     alt="All New Rush SUV"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />70L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-5" class="car-card-specs">
+                  <span class="car-spec spec-gas">70L</span>
+                  <span id="gear-5" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-5" class="car-card-footer">
+                <div id="price-home-5" class="car-price">
                   <div>
-                    <span class="car-price-current">$72.00/</span>
+                    <span id="pcur-5" class="car-price-current">$72.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
-                  <span class="car-price-old">$80.00</span>
+                  <span id="old-home-5" class="car-price-old">$80.00</span>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-5" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 6: CR - V -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-6" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">CR - V</a>
+                  <a href="detail.html?car=home-6" class="car-card-title"
+                    >CR - V</a
+                  >
                   <span class="car-card-type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite CR-V">
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-6"
+                  class="heart-toggle"
+                  aria-label="Favorite CR-V"
+                >
+                  <input id="fav-home-6" type="checkbox" checked />
+                  <span id="heart-ico-home-6" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-6"
+                  class="car-card-media"
+                  id="media-home-6"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-suv.png"
                     alt="Honda CR-V SUV"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-6" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-6" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-6" class="car-card-footer">
+                <div id="price-home-6" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-6" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-6" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 7: All New Terios -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-7" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title"
+                  <a href="detail.html?car=home-7" class="car-card-title"
                     >All New Terios</a
                   >
                   <span class="car-card-type">SUV</span>
                 </div>
                 <label
+                  for="fav-home-7"
                   class="heart-toggle"
                   aria-label="Favorite All New Terios"
                 >
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                  <input id="fav-home-7" type="checkbox" />
+                  <span id="heart-ico-home-7" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-7"
+                  class="car-card-media"
+                  id="media-home-7"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-suv-bronze.png"
                     alt="All New Terios SUV"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />90L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-7" class="car-card-specs">
+                  <span class="car-spec spec-gas">90L</span>
+                  <span id="gear-7" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-7" class="car-card-footer">
+                <div id="price-home-7" class="car-price">
                   <div>
-                    <span class="car-price-current">$74.00/</span>
+                    <span id="pcur-7" class="car-price-current">$74.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-7" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 8: CR - V -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-8" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">CR - V</a>
+                  <a href="detail.html?car=home-8" class="car-card-title"
+                    >CR - V</a
+                  >
                   <span class="car-card-type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite CR-V">
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-8"
+                  class="heart-toggle"
+                  aria-label="Favorite CR-V"
+                >
+                  <input id="fav-home-8" type="checkbox" checked />
+                  <span id="heart-ico-home-8" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-8"
+                  class="car-card-media"
+                  id="media-home-8"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-suv.png"
-                    alt="Honda CR-V SUV"
+                    alt="Honda CR-V SUV exterior view"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-8" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-8" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-8" class="car-card-footer">
+                <div id="price-home-8" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-8" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-8" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 9: MG ZX Exclusice -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-9" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title"
+                  <a href="detail.html?car=home-9" class="car-card-title"
                     >MG ZX Exclusice</a
                   >
                   <span class="car-card-type">Hatchback</span>
                 </div>
                 <label
+                  for="fav-home-9"
                   class="heart-toggle"
                   aria-label="Favorite MG ZX Exclusice"
                 >
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                  <input id="fav-home-9" type="checkbox" checked />
+                  <span id="heart-ico-home-9" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-9"
+                  class="car-card-media"
+                  id="media-home-9"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-hatchback.png"
                     alt="MG ZX Exclusice Hatchback"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />70L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />4 People</span
-                  >
+                <div id="specs-home-9" class="car-card-specs">
+                  <span class="car-spec spec-gas">70L</span>
+                  <span id="gear-9" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">4 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-9" class="car-card-footer">
+                <div id="price-home-9" class="car-price">
                   <div>
-                    <span class="car-price-current">$76.00/</span>
+                    <span id="pcur-9" class="car-price-current">$76.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
-                  <span class="car-price-old">$80.00</span>
+                  <span id="old-home-9" class="car-price-old">$80.00</span>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-9" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 10: New MG ZS -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-10" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">New MG ZS</a>
+                  <a href="detail.html?car=home-10" class="car-card-title"
+                    >New MG ZS</a
+                  >
                   <span class="car-card-type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite New MG ZS">
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-10"
+                  class="heart-toggle"
+                  aria-label="Favorite New MG ZS"
+                >
+                  <input id="fav-home-10" type="checkbox" />
+                  <span id="heart-ico-home-10" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-10"
+                  class="car-card-media"
+                  id="media-home-10"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-mg-silver.png"
                     alt="New MG ZS SUV"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-10" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-10" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-10" class="car-card-footer">
+                <div id="price-home-10" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-10" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-10" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 11: MG ZX Excite -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-11" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">MG ZX Excite</a>
+                  <a href="detail.html?car=home-11" class="car-card-title"
+                    >MG ZX Excite</a
+                  >
                   <span class="car-card-type">Hatchback</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite MG ZX Excite">
-                  <input type="checkbox" checked />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-11"
+                  class="heart-toggle"
+                  aria-label="Favorite MG ZX Excite"
+                >
+                  <input id="fav-home-11" type="checkbox" checked />
+                  <span id="heart-ico-home-11" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-11"
+                  class="car-card-media"
+                  id="media-home-11"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-hatchback.png"
                     alt="MG ZX Excite Hatchback"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />90L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />4 People</span
-                  >
+                <div id="specs-home-11" class="car-card-specs">
+                  <span class="car-spec spec-gas">90L</span>
+                  <span id="gear-11" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">4 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-11" class="car-card-footer">
+                <div id="price-home-11" class="car-price">
                   <div>
-                    <span class="car-price-current">$74.00/</span>
+                    <span id="pcur-11" class="car-price-current">$74.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-11" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
 
             <!-- Card 12: New MG ZS -->
-            <article class="car-card car-card-compact">
+            <article id="card-home-12" class="car-card car-card-compact">
               <div class="car-card-header">
                 <div>
-                  <a href="detail.html" class="car-card-title">New MG ZS</a>
+                  <a href="detail.html?car=home-12" class="car-card-title"
+                    >New MG ZS</a
+                  >
                   <span class="car-card-type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite New MG ZS">
-                  <input type="checkbox" />
-                  <span class="heart-toggle-icon"></span>
+                <label
+                  for="fav-home-12"
+                  class="heart-toggle"
+                  aria-label="Favorite New MG ZS"
+                >
+                  <input id="fav-home-12" type="checkbox" />
+                  <span id="heart-ico-home-12" class="heart-toggle-icon"></span>
                 </label>
               </div>
               <div class="car-card-body">
-                <a href="detail.html" class="car-card-media">
+                <a
+                  href="detail.html?car=home-12"
+                  class="car-card-media"
+                  id="media-home-12"
+                >
                   <img
                     class="car-card-img"
                     src="assets/images/car-mg-silver.png"
-                    alt="New MG ZS SUV"
+                    alt="New MG ZS SUV exterior view"
                   />
                 </a>
-                <div class="car-card-specs">
-                  <span class="car-spec"
-                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
-                  >
-                  <span class="car-spec"
-                    ><img
-                      src="assets/icons/transmission.svg"
-                      alt=""
-                    />Manual</span
-                  >
-                  <span class="car-spec"
-                    ><img src="assets/icons/people.svg" alt="" />6 People</span
-                  >
+                <div id="specs-home-12" class="car-card-specs">
+                  <span class="car-spec spec-gas">80L</span>
+                  <span id="gear-12" class="car-spec spec-gear">Manual</span>
+                  <span class="car-spec spec-seats">6 People</span>
                 </div>
               </div>
-              <div class="car-card-footer">
-                <div class="car-price">
+              <div id="footer-home-12" class="car-card-footer">
+                <div id="price-home-12" class="car-price">
                   <div>
-                    <span class="car-price-current">$80.00/</span>
+                    <span id="pcur-12" class="car-price-current">$80.00/</span>
                     <span class="car-price-unit">day</span>
                   </div>
                 </div>
-                <a href="payment.html" class="btn btn-primary">Rent Now</a>
+                <a href="payment.html?car=home-12" class="btn btn-primary"
+                  >Rent Now</a
+                >
               </div>
             </article>
           </div>
