@@ -4,25 +4,50 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Morent — Admin Dashboard</title>
-    <meta name="description" content="Morent admin rental dashboard with live route details, top 5 car categories, and recent transactions." />
+    <meta
+      name="description"
+      content="Morent admin rental dashboard with live route details, top 5 car categories, and recent transactions."
+    />
     <link rel="stylesheet" href="styles/style.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <input type="checkbox" id="nav-toggle" class="mobile-menu-checkbox" aria-label="Toggle navigation menu" />
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="mobile-menu-checkbox"
+          aria-label="Toggle navigation menu"
+        />
 
         <div class="header-brand-row">
-          <label for="nav-toggle" class="mobile-menu-btn" aria-label="Open menu">
+          <label
+            for="nav-toggle"
+            class="mobile-menu-btn"
+            aria-label="Open menu"
+          >
             <img src="assets/icons/menu.svg" alt="" width="24" height="24" />
           </label>
           <a href="index.html" class="brand-logo">MORENT</a>
         </div>
 
-        <form class="header-search-wrap" action="category.html" method="get" role="search">
+        <form
+          class="header-search-wrap"
+          action="category.html"
+          method="get"
+          role="search"
+        >
           <div class="search-bar">
-            <img src="assets/icons/search.svg" alt="" class="search-bar__icon" width="20" height="20" />
-            <label for="header-search" class="sr-only">Search something here</label>
+            <img
+              src="assets/icons/search.svg"
+              alt=""
+              class="search-bar__icon"
+              width="20"
+              height="20"
+            />
+            <label for="header-search" class="sr-only"
+              >Search something here</label
+            >
             <input
               id="header-search"
               type="search"
@@ -30,48 +55,104 @@
               class="search-bar__input"
               placeholder="Search something here"
             />
-            <a href="category.html" class="search-bar__filter-inside" aria-label="Filter cars">
-              <img src="assets/icons/filter.svg" alt="" width="22" height="22" />
+            <a
+              href="category.html"
+              class="search-bar__filter-inside"
+              aria-label="Filter cars"
+            >
+              <img
+                src="assets/icons/filter.svg"
+                alt=""
+                width="22"
+                height="22"
+              />
             </a>
           </div>
-          <a href="category.html" class="mobile-filter-btn" aria-label="Filter cars">
+          <a
+            href="category.html"
+            class="mobile-filter-btn"
+            aria-label="Filter cars"
+          >
             <img src="assets/icons/filter.svg" alt="" width="24" height="24" />
           </a>
         </form>
 
         <div class="header-actions">
-          <a href="category.html" class="header-icon-btn" aria-label="Favorites">
-            <img src="assets/icons/heart-header.svg" alt="" width="20" height="20" />
+          <a
+            href="category.html"
+            class="header-icon-btn"
+            aria-label="Favorites"
+          >
+            <img
+              src="assets/icons/heart-header.svg"
+              alt=""
+              width="20"
+              height="20"
+            />
           </a>
 
           <div class="header-dropdown-wrap">
-            <a href="dashboard.html" class="header-icon-btn" aria-label="Notifications">
+            <a
+              href="dashboard.html"
+              class="header-icon-btn"
+              aria-label="Notifications"
+            >
               <img src="assets/icons/bell.svg" alt="" width="20" height="20" />
               <span class="notification-badge" aria-hidden="true"></span>
             </a>
             <div class="header-dropdown-panel">
               <p class="header-dropdown-title">Recent Notifications</p>
-              <a href="dashboard.html" class="header-dropdown-item">Nissan GT-R booking confirmed (#9761)</a>
-              <a href="detail.html" class="header-dropdown-item">New review on Nissan GT-R</a>
+              <a href="dashboard.html" class="header-dropdown-item"
+                >Nissan GT-R booking confirmed (#9761)</a
+              >
+              <a href="detail.html" class="header-dropdown-item"
+                >New review on Nissan GT-R</a
+              >
             </div>
           </div>
 
-          <a href="dashboard.html" class="header-icon-btn" aria-label="Settings">
-            <img src="assets/icons/settings.svg" alt="" width="20" height="20" />
+          <a
+            href="dashboard.html"
+            class="header-icon-btn"
+            aria-label="Settings"
+          >
+            <img
+              src="assets/icons/settings.svg"
+              alt=""
+              width="20"
+              height="20"
+            />
           </a>
 
-          <a href="dashboard.html" class="header-avatar-link" aria-label="Admin Dashboard Profile">
-            <img src="assets/images/avatar-user.svg" alt="User profile" width="44" height="44" />
+          <a
+            href="dashboard.html"
+            class="header-avatar-link"
+            aria-label="Admin Dashboard Profile"
+          >
+            <img
+              src="assets/images/avatar-user.svg"
+              alt="User profile"
+              width="44"
+              height="44"
+            />
           </a>
         </div>
 
         <nav class="mobile-nav-drawer" aria-label="Primary navigation">
           <ul class="mobile-nav-list">
             <li><a href="index.html" class="mobile-nav-link">Home</a></li>
-            <li><a href="category.html" class="mobile-nav-link">Category</a></li>
-            <li><a href="detail.html" class="mobile-nav-link">Car Detail</a></li>
+            <li>
+              <a href="category.html" class="mobile-nav-link">Category</a>
+            </li>
+            <li>
+              <a href="detail.html" class="mobile-nav-link">Car Detail</a>
+            </li>
             <li><a href="payment.html" class="mobile-nav-link">Payment</a></li>
-            <li><a href="dashboard.html" class="mobile-nav-link is-active">Dashboard</a></li>
+            <li>
+              <a href="dashboard.html" class="mobile-nav-link is-active"
+                >Dashboard</a
+              >
+            </li>
           </ul>
         </nav>
       </div>
@@ -79,10 +160,19 @@
 
     <div class="dashboard-shell">
       <aside class="dashboard-sidebar" aria-label="Dashboard Sidebar">
-        <input type="checkbox" id="dash-menu-toggle" class="filter-toggle-checkbox" />
+        <input
+          type="checkbox"
+          id="dash-menu-toggle"
+          class="filter-toggle-checkbox"
+        />
         <label for="dash-menu-toggle" class="filter-mobile-summary">
           <span>Dashboard Menu</span>
-          <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+          <img
+            src="assets/icons/arrow-down.svg"
+            alt=""
+            width="14"
+            height="14"
+          />
         </label>
 
         <nav class="dashboard-sidebar__nav" aria-label="Admin menu">
@@ -91,38 +181,71 @@
               <p class="sidebar-group__label">Main Menu</p>
               <ul class="sidebar-menu">
                 <li>
-                  <a href="dashboard.html" class="sidebar-link sidebar-link--active">
-                    <img src="assets/icons/home.svg" alt="" width="24" height="24" />
+                  <a
+                    href="dashboard.html"
+                    class="sidebar-link sidebar-link--active"
+                  >
+                    <img
+                      src="assets/icons/home.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Dashboard</span>
                   </a>
                 </li>
                 <li>
                   <a href="category.html" class="sidebar-link">
-                    <img src="assets/icons/car.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/car.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Car Rent</span>
                   </a>
                 </li>
                 <li>
                   <a href="dashboard.html" class="sidebar-link">
-                    <img src="assets/icons/chart.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/chart.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Insight</span>
                   </a>
                 </li>
                 <li>
                   <a href="payment.html" class="sidebar-link">
-                    <img src="assets/icons/wallet.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/wallet.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Reimburse</span>
                   </a>
                 </li>
                 <li>
                   <a href="detail.html" class="sidebar-link">
-                    <img src="assets/icons/message.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/message.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Inbox</span>
                   </a>
                 </li>
                 <li>
                   <a href="index.html" class="sidebar-link">
-                    <img src="assets/icons/calendar.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/calendar.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Calender</span>
                   </a>
                 </li>
@@ -134,27 +257,52 @@
               <ul class="sidebar-menu">
                 <li>
                   <a href="dashboard.html" class="sidebar-link">
-                    <img src="assets/icons/settings.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/settings.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Settings</span>
                   </a>
                 </li>
                 <li>
                   <a href="detail.html" class="sidebar-link">
-                    <img src="assets/icons/info.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/info.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Help &amp; Center</span>
                   </a>
                 </li>
                 <li class="theme-row">
                   <span class="theme-row__label">
-                    <img src="assets/icons/briefcase.svg" alt="" width="24" height="24" />
+                    <img
+                      src="assets/icons/briefcase.svg"
+                      alt=""
+                      width="24"
+                      height="24"
+                    />
                     <span>Dark Mode</span>
                   </span>
                   <span class="theme-pill" aria-hidden="true">
                     <span class="theme-pill__dot theme-pill__dot--active">
-                      <img src="assets/icons/sun.svg" alt="" width="16" height="16" />
+                      <img
+                        src="assets/icons/sun.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
                     </span>
                     <span class="theme-pill__dot">
-                      <img src="assets/icons/moon.svg" alt="" width="16" height="16" />
+                      <img
+                        src="assets/icons/moon.svg"
+                        alt=""
+                        width="16"
+                        height="16"
+                      />
                     </span>
                   </span>
                 </li>
@@ -164,7 +312,12 @@
 
           <div>
             <a href="index.html" class="sidebar-link">
-              <img src="assets/icons/logout.svg" alt="" width="24" height="24" />
+              <img
+                src="assets/icons/logout.svg"
+                alt=""
+                width="24"
+                height="24"
+              />
               <span>Log Out</span>
             </a>
           </div>
@@ -178,17 +331,25 @@
           <!-- Left Card: Details Rental -->
           <section class="dash-card" aria-labelledby="details-rental-heading">
             <div class="dash-card__header">
-              <h2 id="details-rental-heading" class="dash-card__title">Details Rental</h2>
+              <h2 id="details-rental-heading" class="dash-card__title">
+                Details Rental
+              </h2>
             </div>
 
             <div class="dash-map-box">
-              <img src="assets/images/dashboard-map.svg" alt="Rental delivery route map across Semarang" />
+              <img
+                src="assets/images/dashboard-map.svg"
+                alt="Rental delivery route map across Semarang"
+              />
             </div>
 
             <div class="dash-car-row">
               <div class="dash-car-row__left">
                 <div class="dash-car-thumb">
-                  <img src="assets/images/car-nissan-gtr.png" alt="Nissan GT-R thumbnail" />
+                  <img
+                    src="assets/images/car-nissan-gtr.png"
+                    alt="Nissan GT-R thumbnail"
+                  />
                 </div>
                 <div>
                   <h3 class="dash-car-name">Nissan GT - R</h3>
@@ -208,21 +369,36 @@
                   <span class="dash-booking-field__label">Locations</span>
                   <span class="dash-booking-field__val">
                     <span>Kota Semarang</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
                 <div class="dash-booking-field">
                   <span class="dash-booking-field__label">Date</span>
                   <span class="dash-booking-field__val">
                     <span>20 July 2022</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
                 <div class="dash-booking-field">
                   <span class="dash-booking-field__label">Time</span>
                   <span class="dash-booking-field__val">
                     <span>07.00</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
               </div>
@@ -230,7 +406,10 @@
 
             <div class="dash-booking-block">
               <div class="booking-card__header">
-                <span class="booking-dot booking-dot--dropoff" aria-hidden="true"></span>
+                <span
+                  class="booking-dot booking-dot--dropoff"
+                  aria-hidden="true"
+                ></span>
                 <h4 class="booking-card__title">Drop - Off</h4>
               </div>
               <div class="dash-booking-fields">
@@ -238,21 +417,36 @@
                   <span class="dash-booking-field__label">Locations</span>
                   <span class="dash-booking-field__val">
                     <span>Kota Semarang</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
                 <div class="dash-booking-field">
                   <span class="dash-booking-field__label">Date</span>
                   <span class="dash-booking-field__val">
                     <span>21 July 2022</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
                 <div class="dash-booking-field">
                   <span class="dash-booking-field__label">Time</span>
                   <span class="dash-booking-field__val">
                     <span>01.00</span>
-                    <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+                    <img
+                      src="assets/icons/arrow-down.svg"
+                      alt=""
+                      width="14"
+                      height="14"
+                    />
                   </span>
                 </div>
               </div>
@@ -261,7 +455,9 @@
             <div class="dash-total-row">
               <div>
                 <p class="dash-total-row__title">Total Rental Price</p>
-                <p class="dash-total-row__sub">Overall price and includes rental discount</p>
+                <p class="dash-total-row__sub">
+                  Overall price and includes rental discount
+                </p>
               </div>
               <span class="dash-total-row__price">$80.00</span>
             </div>
@@ -271,9 +467,16 @@
           <div class="dashboard-col-right">
             <section class="dash-card" aria-labelledby="top5-heading">
               <div class="dash-card__header">
-                <h2 id="top5-heading" class="dash-card__title">Top 5 Car Rental</h2>
+                <h2 id="top5-heading" class="dash-card__title">
+                  Top 5 Car Rental
+                </h2>
                 <a href="category.html" aria-label="More options">
-                  <img src="assets/icons/more.svg" alt="" width="24" height="24" />
+                  <img
+                    src="assets/icons/more.svg"
+                    alt=""
+                    width="24"
+                    height="24"
+                  />
                 </a>
               </div>
 
@@ -289,35 +492,50 @@
                 <ul class="top5-legend">
                   <li class="top5-legend-item">
                     <span class="top5-legend-left">
-                      <span class="top5-dot top5-dot--1" aria-hidden="true"></span>
+                      <span
+                        class="top5-dot top5-dot--1"
+                        aria-hidden="true"
+                      ></span>
                       <span>Sport Car</span>
                     </span>
                     <span class="top5-count">17,439</span>
                   </li>
                   <li class="top5-legend-item">
                     <span class="top5-legend-left">
-                      <span class="top5-dot top5-dot--2" aria-hidden="true"></span>
+                      <span
+                        class="top5-dot top5-dot--2"
+                        aria-hidden="true"
+                      ></span>
                       <span>SUV</span>
                     </span>
                     <span class="top5-count">9,478</span>
                   </li>
                   <li class="top5-legend-item">
                     <span class="top5-legend-left">
-                      <span class="top5-dot top5-dot--3" aria-hidden="true"></span>
+                      <span
+                        class="top5-dot top5-dot--3"
+                        aria-hidden="true"
+                      ></span>
                       <span>Coupe</span>
                     </span>
                     <span class="top5-count">18,197</span>
                   </li>
                   <li class="top5-legend-item">
                     <span class="top5-legend-left">
-                      <span class="top5-dot top5-dot--4" aria-hidden="true"></span>
+                      <span
+                        class="top5-dot top5-dot--4"
+                        aria-hidden="true"
+                      ></span>
                       <span>Hatchback</span>
                     </span>
                     <span class="top5-count">12,510</span>
                   </li>
                   <li class="top5-legend-item">
                     <span class="top5-legend-left">
-                      <span class="top5-dot top5-dot--5" aria-hidden="true"></span>
+                      <span
+                        class="top5-dot top5-dot--5"
+                        aria-hidden="true"
+                      ></span>
                       <span>MPV</span>
                     </span>
                     <span class="top5-count">14,406</span>
@@ -328,7 +546,9 @@
 
             <section class="dash-card" aria-labelledby="recent-tx-heading">
               <div class="dash-card__header">
-                <h2 id="recent-tx-heading" class="dash-card__title">Recent Transaction</h2>
+                <h2 id="recent-tx-heading" class="dash-card__title">
+                  Recent Transaction
+                </h2>
                 <a href="category.html" class="dash-card__link">View All</a>
               </div>
 
@@ -336,7 +556,10 @@
                 <li class="tx-item">
                   <a href="detail.html" class="tx-item__left">
                     <span class="tx-item__img">
-                      <img src="assets/images/car-nissan-gtr.png" alt="Nissan GT-R" />
+                      <img
+                        src="assets/images/car-nissan-gtr.png"
+                        alt="Nissan GT-R"
+                      />
                     </span>
                     <span>
                       <span class="tx-item__name">Nissan GT - R</span>
@@ -352,7 +575,10 @@
                 <li class="tx-item">
                   <a href="detail.html" class="tx-item__left">
                     <span class="tx-item__img">
-                      <img src="assets/images/car-koenigsegg.png" alt="Koenigsegg" />
+                      <img
+                        src="assets/images/car-koenigsegg.png"
+                        alt="Koenigsegg"
+                      />
                     </span>
                     <span>
                       <span class="tx-item__name">Koegnigsegg</span>
@@ -368,7 +594,10 @@
                 <li class="tx-item">
                   <a href="detail.html" class="tx-item__left">
                     <span class="tx-item__img">
-                      <img src="assets/images/car-rolls-royce.png" alt="Rolls-Royce" />
+                      <img
+                        src="assets/images/car-rolls-royce.png"
+                        alt="Rolls-Royce"
+                      />
                     </span>
                     <span>
                       <span class="tx-item__name">Rolls - Royce</span>
@@ -409,7 +638,8 @@
           <div class="footer-brand">
             <a href="index.html" class="brand-logo">MORENT</a>
             <p class="footer-tagline">
-              Our vision is to provide convenience and help increase your sales business.
+              Our vision is to provide convenience and help increase your sales
+              business.
             </p>
           </div>
 
@@ -417,20 +647,40 @@
             <div>
               <h3 class="footer-col__title">About</h3>
               <ul class="footer-col__list">
-                <li><a href="index.html" class="footer-col__link">How it works</a></li>
-                <li><a href="category.html" class="footer-col__link">Featured</a></li>
-                <li><a href="detail.html" class="footer-col__link">Partnership</a></li>
-                <li><a href="dashboard.html" class="footer-col__link">Business Relation</a></li>
+                <li>
+                  <a href="index.html" class="footer-col__link">How it works</a>
+                </li>
+                <li>
+                  <a href="category.html" class="footer-col__link">Featured</a>
+                </li>
+                <li>
+                  <a href="detail.html" class="footer-col__link">Partnership</a>
+                </li>
+                <li>
+                  <a href="dashboard.html" class="footer-col__link"
+                    >Business Relation</a
+                  >
+                </li>
               </ul>
             </div>
 
             <div>
               <h3 class="footer-col__title">Community</h3>
               <ul class="footer-col__list">
-                <li><a href="index.html" class="footer-col__link">Events</a></li>
-                <li><a href="category.html" class="footer-col__link">Blog</a></li>
-                <li><a href="detail.html" class="footer-col__link">Podcast</a></li>
-                <li><a href="payment.html" class="footer-col__link">Invite a friend</a></li>
+                <li>
+                  <a href="index.html" class="footer-col__link">Events</a>
+                </li>
+                <li>
+                  <a href="category.html" class="footer-col__link">Blog</a>
+                </li>
+                <li>
+                  <a href="detail.html" class="footer-col__link">Podcast</a>
+                </li>
+                <li>
+                  <a href="payment.html" class="footer-col__link"
+                    >Invite a friend</a
+                  >
+                </li>
               </ul>
             </div>
 
@@ -438,9 +688,13 @@
               <h3 class="footer-col__title">Socials</h3>
               <ul class="footer-col__list">
                 <li><a href="#discord" class="footer-col__link">Discord</a></li>
-                <li><a href="#instagram" class="footer-col__link">Instagram</a></li>
+                <li>
+                  <a href="#instagram" class="footer-col__link">Instagram</a>
+                </li>
                 <li><a href="#twitter" class="footer-col__link">Twitter</a></li>
-                <li><a href="#facebook" class="footer-col__link">Facebook</a></li>
+                <li>
+                  <a href="#facebook" class="footer-col__link">Facebook</a>
+                </li>
               </ul>
             </div>
           </div>
@@ -448,7 +702,9 @@
 
         <div class="footer-bottom">
           <div class="footer-legal-links">
-            <a href="#privacy" class="footer-legal-link">Privacy &amp; Policy</a>
+            <a href="#privacy" class="footer-legal-link"
+              >Privacy &amp; Policy</a
+            >
             <a href="#terms" class="footer-legal-link">Terms &amp; Condition</a>
           </div>
           <p class="footer-copyright">&copy;2022 MORENT. All rights reserved</p>

@@ -3,47 +3,49 @@
    Raw CSS • Mobile-First • Flexbox & CSS Grid • CSS Custom Properties
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 
 :root {
   /* Brand & Accent Colors */
-  --primary-color: #3563E9;
-  --primary-hover: #264BC8;
-  --primary-light: #54A6FF;
+  --primary-color: #3563e9;
+  --primary-hover: #264bc8;
+  --primary-light: #54a6ff;
   --primary-soft: rgba(53, 99, 233, 0.08);
 
   /* Surfaces & Backgrounds */
-  --bg-body: #F6F7F9;
-  --bg-surface: #FFFFFF;
-  --bg-input: #F6F7F9;
-  --bg-subtle: #F3F5F7;
+  --bg-body: #f6f7f9;
+  --bg-surface: #ffffff;
+  --bg-input: #f6f7f9;
+  --bg-subtle: #f3f5f7;
 
   /* Typography Colors */
-  --text-primary: #1A202C;
+  --text-primary: #1a202c;
   --text-secondary: #596780;
-  --text-muted: #90A3BF;
-  --text-inverse: #FFFFFF;
+  --text-muted: #90a3bf;
+  --text-inverse: #ffffff;
 
   /* Borders & Dividers */
   --border-color: rgba(195, 212, 233, 0.4);
-  --border-solid: #E0E7F1;
+  --border-solid: #e0e7f1;
   --divider-footer: rgba(19, 19, 19, 0.16);
 
   /* Semantic Colors */
-  --danger-color: #ED3F3F;
-  --notification-dot: #FF4423;
-  --star-gold: #FBAD39;
-  --success-color: #3BB77E;
+  --danger-color: #ed3f3f;
+  --notification-dot: #ff4423;
+  --star-gold: #fbad39;
+  --success-color: #3bb77e;
 
   /* Chart Palette */
-  --chart-1: #0D3559;
-  --chart-2: #175D9C;
-  --chart-3: #2185DE;
-  --chart-4: #63A9E8;
-  --chart-5: #A6CEF2;
+  --chart-1: #0d3559;
+  --chart-2: #175d9c;
+  --chart-3: #2185de;
+  --chart-4: #63a9e8;
+  --chart-5: #a6cef2;
 
   /* Typography */
-  --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family:
+    "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
 
   /* Radii & Shadows */
   --radius-sm: 4px;
@@ -239,7 +241,10 @@ ol {
   border: 1px solid var(--border-color);
   background-color: var(--bg-surface);
   position: relative;
-  transition: border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .header-icon-btn:hover {
@@ -274,7 +279,9 @@ ol {
   overflow: hidden;
   border: 1px solid var(--border-color);
   flex-shrink: 0;
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .header-avatar-link:hover {
@@ -354,7 +361,9 @@ ol {
   border-radius: var(--radius-lg);
   background-color: var(--bg-surface);
   flex-shrink: 0;
-  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .mobile-filter-btn:hover {
@@ -390,7 +399,9 @@ ol {
   font-size: 14px;
   font-weight: 600;
   color: var(--text-secondary);
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .mobile-nav-link:hover,
@@ -673,7 +684,10 @@ ol {
   line-height: 1.4;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .btn--primary {
@@ -693,7 +707,7 @@ ol {
 }
 
 .btn--info:hover {
-  background-color: #3D95F5;
+  background-color: #3d95f5;
   transform: translateY(-1px);
 }
 
@@ -734,10 +748,26 @@ ol {
 .hero-card--light {
   background-color: var(--primary-light);
   background-image:
-    radial-gradient(circle at 62% 72%, rgba(255, 255, 255, 0.14) 0 80px, transparent 81px),
-    radial-gradient(circle at 62% 72%, rgba(255, 255, 255, 0.08) 81px 145px, transparent 146px),
-    radial-gradient(circle at 62% 72%, rgba(255, 255, 255, 0.06) 146px 215px, transparent 216px),
-    radial-gradient(circle at 62% 72%, rgba(255, 255, 255, 0.04) 216px 290px, transparent 291px);
+    radial-gradient(
+      circle at 62% 72%,
+      rgba(255, 255, 255, 0.14) 0 80px,
+      transparent 81px
+    ),
+    radial-gradient(
+      circle at 62% 72%,
+      rgba(255, 255, 255, 0.08) 81px 145px,
+      transparent 146px
+    ),
+    radial-gradient(
+      circle at 62% 72%,
+      rgba(255, 255, 255, 0.06) 146px 215px,
+      transparent 216px
+    ),
+    radial-gradient(
+      circle at 62% 72%,
+      rgba(255, 255, 255, 0.04) 216px 290px,
+      transparent 291px
+    );
 }
 
 .hero-card--dark {
@@ -876,7 +906,7 @@ ol {
 }
 
 .booking-dot::after {
-  content: '';
+  content: "";
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -948,7 +978,9 @@ ol {
   margin: -14px 0;
   z-index: 3;
   flex-shrink: 0;
-  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    transform var(--transition-fast);
 }
 
 .booking-swap-btn:hover {
@@ -1102,7 +1134,9 @@ ol {
   flex-direction: column;
   justify-content: space-between;
   box-shadow: var(--shadow-card);
-  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .car-card:hover {
@@ -1159,7 +1193,7 @@ ol {
 .heart-toggle__icon {
   width: 22px;
   height: 22px;
-  background-image: url('../assets/icons/heart-outline.svg');
+  background-image: url("../assets/icons/heart-outline.svg");
   background-size: contain;
   background-repeat: no-repeat;
   background-position: center;
@@ -1167,7 +1201,7 @@ ol {
 }
 
 .heart-toggle input:checked + .heart-toggle__icon {
-  background-image: url('../assets/icons/heart-filled.svg');
+  background-image: url("../assets/icons/heart-filled.svg");
   transform: scale(1.1);
 }
 
@@ -1196,7 +1230,7 @@ ol {
 }
 
 .car-card__media::after {
-  content: '';
+  content: "";
   position: absolute;
   bottom: 0;
   left: 0;
@@ -1854,7 +1888,9 @@ ol {
   color: var(--text-muted);
   padding: 8px 16px;
   border-radius: var(--radius-sm);
-  transition: color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .show-all-btn:hover {
@@ -2035,7 +2071,9 @@ ol {
   font-size: 14px;
   font-weight: 500;
   color: var(--text-primary);
-  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .form-field__control::placeholder {
@@ -2421,7 +2459,9 @@ ol {
   font-size: 16px;
   font-weight: 500;
   color: var(--text-muted);
-  transition: background-color var(--transition-fast), color var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .sidebar-link:hover {
@@ -2703,11 +2743,21 @@ ol {
   flex-shrink: 0;
 }
 
-.top5-dot--1 { background-color: var(--chart-1); }
-.top5-dot--2 { background-color: var(--chart-2); }
-.top5-dot--3 { background-color: var(--chart-3); }
-.top5-dot--4 { background-color: var(--chart-4); }
-.top5-dot--5 { background-color: var(--chart-5); }
+.top5-dot--1 {
+  background-color: var(--chart-1);
+}
+.top5-dot--2 {
+  background-color: var(--chart-2);
+}
+.top5-dot--3 {
+  background-color: var(--chart-3);
+}
+.top5-dot--4 {
+  background-color: var(--chart-4);
+}
+.top5-dot--5 {
+  background-color: var(--chart-5);
+}
 
 .top5-count {
   font-weight: 600;

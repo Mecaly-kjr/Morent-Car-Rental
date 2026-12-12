@@ -4,25 +4,50 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Morent — Nissan GT-R Car Detail</title>
-    <meta name="description" content="View specifications, gallery photos, and customer reviews for Nissan GT-R on Morent." />
+    <meta
+      name="description"
+      content="View specifications, gallery photos, and customer reviews for Nissan GT-R on Morent."
+    />
     <link rel="stylesheet" href="styles/style.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <input type="checkbox" id="nav-toggle" class="mobile-menu-checkbox" aria-label="Toggle navigation menu" />
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="mobile-menu-checkbox"
+          aria-label="Toggle navigation menu"
+        />
 
         <div class="header-brand-row">
-          <label for="nav-toggle" class="mobile-menu-btn" aria-label="Open menu">
+          <label
+            for="nav-toggle"
+            class="mobile-menu-btn"
+            aria-label="Open menu"
+          >
             <img src="assets/icons/menu.svg" alt="" width="24" height="24" />
           </label>
           <a href="index.html" class="brand-logo">MORENT</a>
         </div>
 
-        <form class="header-search-wrap" action="category.html" method="get" role="search">
+        <form
+          class="header-search-wrap"
+          action="category.html"
+          method="get"
+          role="search"
+        >
           <div class="search-bar">
-            <img src="assets/icons/search.svg" alt="" class="search-bar__icon" width="20" height="20" />
-            <label for="header-search" class="sr-only">Search something here</label>
+            <img
+              src="assets/icons/search.svg"
+              alt=""
+              class="search-bar__icon"
+              width="20"
+              height="20"
+            />
+            <label for="header-search" class="sr-only"
+              >Search something here</label
+            >
             <input
               id="header-search"
               type="search"
@@ -30,48 +55,104 @@
               class="search-bar__input"
               placeholder="Search something here"
             />
-            <a href="category.html" class="search-bar__filter-inside" aria-label="Filter cars">
-              <img src="assets/icons/filter.svg" alt="" width="22" height="22" />
+            <a
+              href="category.html"
+              class="search-bar__filter-inside"
+              aria-label="Filter cars"
+            >
+              <img
+                src="assets/icons/filter.svg"
+                alt=""
+                width="22"
+                height="22"
+              />
             </a>
           </div>
-          <a href="category.html" class="mobile-filter-btn" aria-label="Filter cars">
+          <a
+            href="category.html"
+            class="mobile-filter-btn"
+            aria-label="Filter cars"
+          >
             <img src="assets/icons/filter.svg" alt="" width="24" height="24" />
           </a>
         </form>
 
         <div class="header-actions">
-          <a href="category.html" class="header-icon-btn" aria-label="Favorites">
-            <img src="assets/icons/heart-header.svg" alt="" width="20" height="20" />
+          <a
+            href="category.html"
+            class="header-icon-btn"
+            aria-label="Favorites"
+          >
+            <img
+              src="assets/icons/heart-header.svg"
+              alt=""
+              width="20"
+              height="20"
+            />
           </a>
 
           <div class="header-dropdown-wrap">
-            <a href="dashboard.html" class="header-icon-btn" aria-label="Notifications">
+            <a
+              href="dashboard.html"
+              class="header-icon-btn"
+              aria-label="Notifications"
+            >
               <img src="assets/icons/bell.svg" alt="" width="20" height="20" />
               <span class="notification-badge" aria-hidden="true"></span>
             </a>
             <div class="header-dropdown-panel">
               <p class="header-dropdown-title">Recent Notifications</p>
-              <a href="dashboard.html" class="header-dropdown-item">Nissan GT-R booking confirmed (#9761)</a>
-              <a href="detail.html" class="header-dropdown-item">New review on Nissan GT-R</a>
+              <a href="dashboard.html" class="header-dropdown-item"
+                >Nissan GT-R booking confirmed (#9761)</a
+              >
+              <a href="detail.html" class="header-dropdown-item"
+                >New review on Nissan GT-R</a
+              >
             </div>
           </div>
 
-          <a href="dashboard.html" class="header-icon-btn" aria-label="Settings">
-            <img src="assets/icons/settings.svg" alt="" width="20" height="20" />
+          <a
+            href="dashboard.html"
+            class="header-icon-btn"
+            aria-label="Settings"
+          >
+            <img
+              src="assets/icons/settings.svg"
+              alt=""
+              width="20"
+              height="20"
+            />
           </a>
 
-          <a href="dashboard.html" class="header-avatar-link" aria-label="Admin Dashboard Profile">
-            <img src="assets/images/avatar-user.svg" alt="User profile" width="44" height="44" />
+          <a
+            href="dashboard.html"
+            class="header-avatar-link"
+            aria-label="Admin Dashboard Profile"
+          >
+            <img
+              src="assets/images/avatar-user.svg"
+              alt="User profile"
+              width="44"
+              height="44"
+            />
           </a>
         </div>
 
         <nav class="mobile-nav-drawer" aria-label="Primary navigation">
           <ul class="mobile-nav-list">
             <li><a href="index.html" class="mobile-nav-link">Home</a></li>
-            <li><a href="category.html" class="mobile-nav-link">Category</a></li>
-            <li><a href="detail.html" class="mobile-nav-link is-active">Car Detail</a></li>
+            <li>
+              <a href="category.html" class="mobile-nav-link">Category</a>
+            </li>
+            <li>
+              <a href="detail.html" class="mobile-nav-link is-active"
+                >Car Detail</a
+              >
+            </li>
             <li><a href="payment.html" class="mobile-nav-link">Payment</a></li>
-            <li><a href="dashboard.html" class="mobile-nav-link">Dashboard</a></li>
+            <li>
+              <a href="dashboard.html" class="mobile-nav-link">Dashboard</a>
+            </li>
           </ul>
         </nav>
       </div>
@@ -79,10 +160,19 @@
 
     <div class="catalog-shell">
       <aside class="filter-sidebar" aria-label="Car Filters">
-        <input type="checkbox" id="filter-toggle" class="filter-toggle-checkbox" />
+        <input
+          type="checkbox"
+          id="filter-toggle"
+          class="filter-toggle-checkbox"
+        />
         <label for="filter-toggle" class="filter-mobile-summary">
           <span>Filter Cars (Type, Capacity, Price)</span>
-          <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+          <img
+            src="assets/icons/arrow-down.svg"
+            alt=""
+            width="14"
+            height="14"
+          />
         </label>
 
         <form class="filter-groups" aria-label="Filter options">
@@ -91,27 +181,40 @@
             <div class="filter-options">
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="sport" checked />
-                <span>Sport <span class="filter-checkbox__count">(10)</span></span>
+                <span
+                  >Sport <span class="filter-checkbox__count">(10)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="suv" checked />
-                <span>SUV <span class="filter-checkbox__count">(12)</span></span>
+                <span
+                  >SUV <span class="filter-checkbox__count">(12)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="mpv" />
-                <span>MPV <span class="filter-checkbox__count">(16)</span></span>
+                <span
+                  >MPV <span class="filter-checkbox__count">(16)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="sedan" />
-                <span>Sedan <span class="filter-checkbox__count">(20)</span></span>
+                <span
+                  >Sedan <span class="filter-checkbox__count">(20)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="coupe" />
-                <span>Coupe <span class="filter-checkbox__count">(14)</span></span>
+                <span
+                  >Coupe <span class="filter-checkbox__count">(14)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="type" value="hatchback" />
-                <span>Hatchback <span class="filter-checkbox__count">(14)</span></span>
+                <span
+                  >Hatchback
+                  <span class="filter-checkbox__count">(14)</span></span
+                >
               </label>
             </div>
           </div>
@@ -121,19 +224,31 @@
             <div class="filter-options">
               <label class="filter-checkbox">
                 <input type="checkbox" name="capacity" value="2" checked />
-                <span>2 Person <span class="filter-checkbox__count">(10)</span></span>
+                <span
+                  >2 Person
+                  <span class="filter-checkbox__count">(10)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="capacity" value="4" />
-                <span>4 Person <span class="filter-checkbox__count">(14)</span></span>
+                <span
+                  >4 Person
+                  <span class="filter-checkbox__count">(14)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="capacity" value="6" />
-                <span>6 Person <span class="filter-checkbox__count">(12)</span></span>
+                <span
+                  >6 Person
+                  <span class="filter-checkbox__count">(12)</span></span
+                >
               </label>
               <label class="filter-checkbox">
                 <input type="checkbox" name="capacity" value="8" checked />
-                <span>8 or More <span class="filter-checkbox__count">(16)</span></span>
+                <span
+                  >8 or More
+                  <span class="filter-checkbox__count">(16)</span></span
+                >
               </label>
             </div>
           </div>
@@ -141,7 +256,9 @@
           <div>
             <h2 class="filter-group__title">Price</h2>
             <div class="price-range-wrap">
-              <label for="detail-price-range" class="sr-only">Maximum price per day</label>
+              <label for="detail-price-range" class="sr-only"
+                >Maximum price per day</label
+              >
               <input
                 id="detail-price-range"
                 type="range"
@@ -162,27 +279,42 @@
           <div class="detail-gallery">
             <div class="detail-showcase">
               <div>
-                <h1 class="detail-showcase__title">Sports car with the best design and acceleration</h1>
+                <h1 class="detail-showcase__title">
+                  Sports car with the best design and acceleration
+                </h1>
                 <p class="detail-showcase__text">
-                  Safety and comfort while driving a futuristic and elegant sports car
+                  Safety and comfort while driving a futuristic and elegant
+                  sports car
                 </p>
               </div>
               <div class="detail-showcase__img">
-                <img src="assets/images/car-nissan-gtr.png" alt="Nissan GT-R sports coupe side angle" />
+                <img
+                  src="assets/images/car-nissan-gtr.png"
+                  alt="Nissan GT-R sports coupe side angle"
+                />
               </div>
             </div>
 
             <div class="detail-thumbs" aria-label="Vehicle gallery thumbnails">
               <div class="detail-thumb detail-thumb--active">
                 <div class="detail-thumb__inner">
-                  <img src="assets/images/car-nissan-gtr.png" alt="Nissan GT-R exterior view" />
+                  <img
+                    src="assets/images/car-nissan-gtr.png"
+                    alt="Nissan GT-R exterior view"
+                  />
                 </div>
               </div>
               <div class="detail-thumb">
-                <img src="assets/images/car-interior-1.jpg" alt="Sports car cockpit steering wheel and dashboard" />
+                <img
+                  src="assets/images/car-interior-1.jpg"
+                  alt="Sports car cockpit steering wheel and dashboard"
+                />
               </div>
               <div class="detail-thumb">
-                <img src="assets/images/car-interior-2.jpg" alt="Quilted black leather sport car seats" />
+                <img
+                  src="assets/images/car-interior-2.jpg"
+                  alt="Quilted black leather sport car seats"
+                />
               </div>
             </div>
           </div>
@@ -211,8 +343,9 @@
             </div>
 
             <p class="detail-info__desc">
-              NISMO has become the embodiment of Nissan's outstanding performance, inspired by the most
-              unforgiving proving ground, the race track.
+              NISMO has become the embodiment of Nissan's outstanding
+              performance, inspired by the most unforgiving proving ground, the
+              race track.
             </p>
 
             <dl class="detail-specs-grid">
@@ -242,7 +375,9 @@
                 </div>
                 <span class="detail-price__old">$100.00</span>
               </div>
-              <a href="payment.html" class="btn btn--primary btn--lg">Rent Now</a>
+              <a href="payment.html" class="btn btn--primary btn--lg"
+                >Rent Now</a
+              >
             </div>
           </article>
         </section>
@@ -257,7 +392,12 @@
           <div class="reviews-list">
             <article class="review-item">
               <div class="review-item__avatar">
-                <img src="assets/images/avatar-alex.svg" alt="Alex Stanton portrait" width="56" height="56" />
+                <img
+                  src="assets/images/avatar-alex.svg"
+                  alt="Alex Stanton portrait"
+                  width="56"
+                  height="56"
+                />
               </div>
               <div class="review-item__body">
                 <div class="review-item__head">
@@ -277,16 +417,22 @@
                   </div>
                 </div>
                 <p class="review-item__text">
-                  We are very happy with the service from the MORENT App. Morent has a low price and also a large
-                  variety of cars with good and comfortable facilities. In addition, the service provided by the
-                  officers is also very friendly and very polite.
+                  We are very happy with the service from the MORENT App. Morent
+                  has a low price and also a large variety of cars with good and
+                  comfortable facilities. In addition, the service provided by
+                  the officers is also very friendly and very polite.
                 </p>
               </div>
             </article>
 
             <article class="review-item">
               <div class="review-item__avatar">
-                <img src="assets/images/avatar-skylar.svg" alt="Skylar Dias portrait" width="56" height="56" />
+                <img
+                  src="assets/images/avatar-skylar.svg"
+                  alt="Skylar Dias portrait"
+                  width="56"
+                  height="56"
+                />
               </div>
               <div class="review-item__body">
                 <div class="review-item__head">
@@ -306,9 +452,11 @@
                   </div>
                 </div>
                 <p class="review-item__text">
-                  We are greatly helped by the services of the MORENT Application. Morent has low prices and also a
-                  wide variety of cars with good and comfortable facilities. In addition, the service provided by the
-                  officers is also very friendly and very polite.
+                  We are greatly helped by the services of the MORENT
+                  Application. Morent has low prices and also a wide variety of
+                  cars with good and comfortable facilities. In addition, the
+                  service provided by the officers is also very friendly and
+                  very polite.
                 </p>
               </div>
             </article>
@@ -317,7 +465,12 @@
           <div class="reviews-show-all">
             <a href="category.html" class="show-all-btn">
               <span>Show All</span>
-              <img src="assets/icons/arrow-down.svg" alt="" width="14" height="14" />
+              <img
+                src="assets/icons/arrow-down.svg"
+                alt=""
+                width="14"
+                height="14"
+              />
             </a>
           </div>
         </section>
@@ -325,7 +478,9 @@
         <!-- Recent Car Row -->
         <section class="car-section" aria-labelledby="recent-cars-heading">
           <div class="section-header">
-            <h2 id="recent-cars-heading" class="section-header__title">Recent Car</h2>
+            <h2 id="recent-cars-heading" class="section-header__title">
+              Recent Car
+            </h2>
             <a href="category.html" class="section-header__link">View All</a>
           </div>
 
@@ -343,12 +498,24 @@
               </div>
               <div class="car-card__body">
                 <a href="detail.html" class="car-card__media">
-                  <img src="assets/images/car-koenigsegg.png" alt="Koenigsegg Sport car" />
+                  <img
+                    src="assets/images/car-koenigsegg.png"
+                    alt="Koenigsegg Sport car"
+                  />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />90L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />2 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />90L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />2 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -365,7 +532,9 @@
             <article class="car-card">
               <div class="car-card__header">
                 <div>
-                  <a href="detail.html" class="car-card__title">Nissan GT - R</a>
+                  <a href="detail.html" class="car-card__title"
+                    >Nissan GT - R</a
+                  >
                   <span class="car-card__type">Sport</span>
                 </div>
                 <label class="heart-toggle" aria-label="Favorite Nissan GT-R">
@@ -375,12 +544,24 @@
               </div>
               <div class="car-card__body">
                 <a href="detail.html" class="car-card__media">
-                  <img src="assets/images/car-nissan-gtr.png" alt="Nissan GT-R Sport car" />
+                  <img
+                    src="assets/images/car-nissan-gtr.png"
+                    alt="Nissan GT-R Sport car"
+                  />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />80L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />2 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />2 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -408,12 +589,24 @@
               </div>
               <div class="car-card__body">
                 <a href="detail.html" class="car-card__media">
-                  <img src="assets/images/car-rolls-royce.png" alt="Rolls-Royce sedan" />
+                  <img
+                    src="assets/images/car-rolls-royce.png"
+                    alt="Rolls-Royce sedan"
+                  />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />70L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />4 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />70L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />4 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -432,7 +625,9 @@
         <!-- Recommendation Car Row -->
         <section class="car-section" aria-labelledby="detail-rec-heading">
           <div class="section-header">
-            <h2 id="detail-rec-heading" class="section-header__title">Recommendation Car</h2>
+            <h2 id="detail-rec-heading" class="section-header__title">
+              Recommendation Car
+            </h2>
             <a href="category.html" class="section-header__link">View All</a>
           </div>
 
@@ -450,12 +645,24 @@
               </div>
               <div class="car-card__body">
                 <a href="detail.html" class="car-card__media">
-                  <img src="assets/images/car-suv-bronze.png" alt="All New Rush SUV" />
+                  <img
+                    src="assets/images/car-suv-bronze.png"
+                    alt="All New Rush SUV"
+                  />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />70L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />6 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />70L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />6 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -486,9 +693,18 @@
                   <img src="assets/images/car-suv.png" alt="Honda CR-V SUV" />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />80L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />6 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />80L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />6 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -505,22 +721,39 @@
             <article class="car-card">
               <div class="car-card__header">
                 <div>
-                  <a href="detail.html" class="car-card__title">All New Terios</a>
+                  <a href="detail.html" class="car-card__title"
+                    >All New Terios</a
+                  >
                   <span class="car-card__type">SUV</span>
                 </div>
-                <label class="heart-toggle" aria-label="Favorite All New Terios">
+                <label
+                  class="heart-toggle"
+                  aria-label="Favorite All New Terios"
+                >
                   <input type="checkbox" />
                   <span class="heart-toggle__icon"></span>
                 </label>
               </div>
               <div class="car-card__body">
                 <a href="detail.html" class="car-card__media">
-                  <img src="assets/images/car-suv-bronze.png" alt="All New Terios SUV" />
+                  <img
+                    src="assets/images/car-suv-bronze.png"
+                    alt="All New Terios SUV"
+                  />
                 </a>
                 <div class="car-card__specs">
-                  <span class="car-spec"><img src="assets/icons/gas-station.svg" alt="" />90L</span>
-                  <span class="car-spec"><img src="assets/icons/transmission.svg" alt="" />Manual</span>
-                  <span class="car-spec"><img src="assets/icons/people.svg" alt="" />6 People</span>
+                  <span class="car-spec"
+                    ><img src="assets/icons/gas-station.svg" alt="" />90L</span
+                  >
+                  <span class="car-spec"
+                    ><img
+                      src="assets/icons/transmission.svg"
+                      alt=""
+                    />Manual</span
+                  >
+                  <span class="car-spec"
+                    ><img src="assets/icons/people.svg" alt="" />6 People</span
+                  >
                 </div>
               </div>
               <div class="car-card__footer">
@@ -544,7 +777,8 @@
           <div class="footer-brand">
             <a href="index.html" class="brand-logo">MORENT</a>
             <p class="footer-tagline">
-              Our vision is to provide convenience and help increase your sales business.
+              Our vision is to provide convenience and help increase your sales
+              business.
             </p>
           </div>
 
@@ -552,20 +786,40 @@
             <div>
               <h3 class="footer-col__title">About</h3>
               <ul class="footer-col__list">
-                <li><a href="index.html" class="footer-col__link">How it works</a></li>
-                <li><a href="category.html" class="footer-col__link">Featured</a></li>
-                <li><a href="detail.html" class="footer-col__link">Partnership</a></li>
-                <li><a href="dashboard.html" class="footer-col__link">Business Relation</a></li>
+                <li>
+                  <a href="index.html" class="footer-col__link">How it works</a>
+                </li>
+                <li>
+                  <a href="category.html" class="footer-col__link">Featured</a>
+                </li>
+                <li>
+                  <a href="detail.html" class="footer-col__link">Partnership</a>
+                </li>
+                <li>
+                  <a href="dashboard.html" class="footer-col__link"
+                    >Business Relation</a
+                  >
+                </li>
               </ul>
             </div>
 
             <div>
               <h3 class="footer-col__title">Community</h3>
               <ul class="footer-col__list">
-                <li><a href="index.html" class="footer-col__link">Events</a></li>
-                <li><a href="category.html" class="footer-col__link">Blog</a></li>
-                <li><a href="detail.html" class="footer-col__link">Podcast</a></li>
-                <li><a href="payment.html" class="footer-col__link">Invite a friend</a></li>
+                <li>
+                  <a href="index.html" class="footer-col__link">Events</a>
+                </li>
+                <li>
+                  <a href="category.html" class="footer-col__link">Blog</a>
+                </li>
+                <li>
+                  <a href="detail.html" class="footer-col__link">Podcast</a>
+                </li>
+                <li>
+                  <a href="payment.html" class="footer-col__link"
+                    >Invite a friend</a
+                  >
+                </li>
               </ul>
             </div>
 
@@ -573,9 +827,13 @@
               <h3 class="footer-col__title">Socials</h3>
               <ul class="footer-col__list">
                 <li><a href="#discord" class="footer-col__link">Discord</a></li>
-                <li><a href="#instagram" class="footer-col__link">Instagram</a></li>
+                <li>
+                  <a href="#instagram" class="footer-col__link">Instagram</a>
+                </li>
                 <li><a href="#twitter" class="footer-col__link">Twitter</a></li>
-                <li><a href="#facebook" class="footer-col__link">Facebook</a></li>
+                <li>
+                  <a href="#facebook" class="footer-col__link">Facebook</a>
+                </li>
               </ul>
             </div>
           </div>
@@ -583,7 +841,9 @@
 
         <div class="footer-bottom">
           <div class="footer-legal-links">
-            <a href="#privacy" class="footer-legal-link">Privacy &amp; Policy</a>
+            <a href="#privacy" class="footer-legal-link"
+              >Privacy &amp; Policy</a
+            >
             <a href="#terms" class="footer-legal-link">Terms &amp; Condition</a>
           </div>
           <p class="footer-copyright">&copy;2022 MORENT. All rights reserved</p>
