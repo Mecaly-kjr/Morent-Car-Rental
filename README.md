@@ -58,13 +58,15 @@ Traditional car rental agencies often rely on phone calls, spreadsheets, or frag
 
 ## 📷 Screenshots
 
-Add screenshots of your desktop and mobile pages in `assets/screenshots/` and link them below:
+![alt text](<assets/images/Screenshot From 2026-12-12 04-07-16.png>)
 
-- `![Home Page Screenshot](assets/screenshots/home.png)`
-- `![Category Page Screenshot](assets/screenshots/category.png)`
-- `![Car Detail Page Screenshot](assets/screenshots/detail.png)`
-- `![Payment Page Screenshot](assets/screenshots/payment.png)`
-- `![Dashboard Page Screenshot](assets/screenshots/dashboard.png)`
+![alt text](<assets/images/Screenshot From 2026-12-12 04-08-40.png>)
+
+![alt text](<assets/images/Screenshot From 2026-12-12 04-09-17.png>)
+
+![alt text](<assets/images/Screenshot From 2026-12-12 04-09-54.png>)
+
+![alt text](<assets/images/Screenshot From 2026-12-12 04-10-20.png>)
 
 ---
 
