@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="272" viewBox="0 0 520 272" fill="none">
+  <rect width="520" height="272" rx="10" fill="#EDF1F7"/>
+  <!-- Park & Water zones -->
+  <path d="M370 0H520V272H410C398 220 420 165 395 110C375 65 385 28 370 0Z" fill="#DCE9FC"/>
+  <rect x="28" y="24" width="84" height="58" rx="6" fill="#E0EFE8"/>
+  <rect x="218" y="168" width="96" height="68" rx="6" fill="#E0EFE8"/>
+  <!-- City Blocks -->
+  <rect x="130" y="18" width="76" height="62" rx="5" fill="#E4E9F2"/>
+  <rect x="224" y="18" width="128" height="62" rx="5" fill="#E4E9F2"/>
+  <rect x="24" y="98" width="88" height="58" rx="5" fill="#E4E9F2"/>
+  <rect x="130" y="98" width="110" height="58" rx="5" fill="#E4E9F2"/>
+  <rect x="256" y="98" width="96" height="58" rx="5" fill="#E4E9F2"/>
+  <rect x="24" y="172" width="176" height="72" rx="5" fill="#E4E9F2"/>
+  <rect x="330" y="172" width="60" height="72" rx="5" fill="#E4E9F2"/>
+  <!-- Road Network -->
+  <path d="M0 90H410M0 164H430M120 0V272M212 0V272M360 0V272" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M40 0L180 272M280 0L435 272" stroke="#FFFFFF" stroke-width="6"/>
+  <path d="M0 248H520" stroke="#FFFFFF" stroke-width="8"/>
+  <!-- Roundabout -->
+  <circle cx="212" cy="164" r="14" fill="#EDF1F7" stroke="#FFFFFF" stroke-width="7"/>
+  <!-- Active Route Polyline -->
+  <path d="M84 214L120 214L120 164L212 164L212 90L316 90L316 54" stroke="#3563E9" stroke-opacity="0.22" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 214L120 214L120 164L212 164L212 90L316 90L316 54" stroke="#3563E9" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Start Location Marker -->
+  <circle cx="84" cy="214" r="10" fill="#3563E9" fill-opacity="0.22"/>
+  <circle cx="84" cy="214" r="5" fill="#3563E9" stroke="#FFFFFF" stroke-width="2"/>
+  <!-- Destination Pin / Car Indicator -->
+  <circle cx="316" cy="54" r="16" fill="#3563E9" fill-opacity="0.18"/>
+  <circle cx="316" cy="54" r="10" fill="#3563E9" stroke="#FFFFFF" stroke-width="2.5"/>
+  <path d="M312.5 54L315 56.5L320 51.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Map Labels -->
+  <rect x="336" y="42" width="76" height="24" rx="6" fill="#FFFFFF"/>
+  <text x="346" y="58" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="700" font-size="11" fill="#1A202C">Semarang</text>
+  <rect x="44" y="226" width="84" height="22" rx="6" fill="#FFFFFF"/>
+  <text x="53" y="241" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="600" font-size="10" fill="#596780">Jl. Pemuda 42</text>
+</svg>

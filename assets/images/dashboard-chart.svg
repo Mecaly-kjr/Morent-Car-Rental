@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220" fill="none">
+  <g transform="rotate(-90 110 110)">
+    <!-- Sport Car: 17,439 (24.2%) -> #0D3559 -->
+    <circle cx="110" cy="110" r="84" stroke="#0D3559" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="116 411.79" stroke-dashoffset="0"/>
+    <!-- SUV: 9,478 (13.2%) -> #175D9C -->
+    <circle cx="110" cy="110" r="84" stroke="#175D9C" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="60 467.79" stroke-dashoffset="-128"/>
+    <!-- Coupe: 18,197 (25.3%) -> #2185DE -->
+    <circle cx="110" cy="110" r="84" stroke="#2185DE" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="122 405.79" stroke-dashoffset="-200"/>
+    <!-- Hatchback: 12,510 (17.4%) -> #63A9E8 -->
+    <circle cx="110" cy="110" r="84" stroke="#63A9E8" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="81 446.79" stroke-dashoffset="-334"/>
+    <!-- MPV: 14,406 (20.0%) -> #A6CEF2 -->
+    <circle cx="110" cy="110" r="84" stroke="#A6CEF2" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="94 433.79" stroke-dashoffset="-427"/>
+  </g>
+  <text x="110" y="106" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="700" font-size="24" fill="#1A202C">72,030</text>
+  <text x="110" y="128" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="500" font-size="14" fill="#90A3BF">Rental Car</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="20" viewBox="0 0 92 20" fill="none">
+  <text x="0" y="15" font-family="Arial, sans-serif" font-weight="900" font-style="italic" font-size="16" fill="#1434CB" letter-spacing="-0.5">VISA</text>
+  <circle cx="66" cy="10" r="8" fill="#EB001B"/>
+  <circle cx="77" cy="10" r="8" fill="#F79E1B" fill-opacity="0.88"/>
+</svg>
