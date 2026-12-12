@@ -1,96 +1,142 @@
-# 🏷 Morent — Car Rental Website
+# 🏷 Morent — Car Rental Site
 
-A responsive multi-page car rental web platform replicated from Figma using semantic HTML5 and raw CSS without JavaScript or CSS frameworks.
+A responsive, multi-page car rental platform recreated from a Figma design using semantic HTML5 and pure CSS, without JavaScript or CSS frameworks.
 
 ---
 
 ## 📌 Problem Statement
 
-Traditional car rental agencies often rely on phone calls, spreadsheets, or fragmented booking tools that make comparing vehicles, checking daily rates, and tracking active rentals slow for customers and staff alike. Morent provides a clean, unified storefront and admin dashboard experience where users can browse vehicles by category, inspect specs and reviews, complete a structured booking checkout, and monitor fleet rental activity in one place.
+Traditional car rental agencies often rely on phone calls, spreadsheets, or disconnected booking tools. These methods can make it difficult for customers to compare vehicles, check daily rental rates, and manage bookings efficiently.
+
+Morent provides a clean, unified interface that combines a customer-facing rental platform with an admin dashboard. Customers can browse vehicles by category, explore vehicle specifications and reviews, complete a structured booking process, and view rental information. Administrators can monitor fleet activity and recent transactions through the dashboard.
 
 ---
 
 ## 🎯 Project Goals
 
-- Replicate the Morent High Fidelity Figma design faithfully across five linked pages at mobile and desktop breakpoints
-- Build the entire interface using semantic HTML5 and raw CSS (Flexbox, CSS Grid, and CSS custom properties) with zero JavaScript
-- Maintain a consistent shared header, footer, and reusable `.car-card` component across all pages
-- Provide accessible, labelled form controls for search, category filtering, and multi-step rental checkout
-- Ensure zero horizontal scrolling across all screen sizes starting from `320px`
+- Recreate the Morent High Fidelity Figma design across five connected pages for mobile and desktop screens.
+- Build the entire interface using semantic HTML5 and pure CSS, including Flexbox, CSS Grid, CSS custom properties, and media queries.
+- Maintain a consistent header, footer, and reusable `.car-card` component across all pages.
+- Provide accessible and clearly labelled form controls for search, category filtering, and rental checkout.
+- Ensure the layout works across different screen sizes, starting from 320px, without horizontal page scrolling.
 
 ---
 
 ## 🛠 Tech Stack
 
-**Frontend:**  
+**Frontend:**
 
-- HTML5 (Semantic multi-page architecture)  
-- CSS3 (Raw CSS, CSS Custom Properties in `:root`, Flexbox, CSS Grid, Media Queries)  
+- HTML5 — Semantic multi-page architecture.
+- CSS3 — Pure CSS, custom properties, Flexbox, CSS Grid, and media queries.
 
-**Typography & Design:**  
+**Typography and Design:**
 
-- Google Fonts (`Plus Jakarta Sans`)  
-- Figma (High Fidelity design reference)  
+- Google Fonts — Plus Jakarta Sans.
+- Figma — High Fidelity design reference.
 
-**Build & Tooling:**  
+**Build and Development Tools:**
 
-- Vite (Multi-page dev server & static asset bundling)  
-- Git & GitHub / GitHub Pages (Version control & static hosting)  
+- Vite — Multi-page development server and static asset bundling.
+- Git and GitHub — Version control and project hosting.
+- GitHub Pages — Static site deployment.
 
 ---
 
 ## 🖥 Features
 
-- **Home (`index.html`)**:
- Dual promotional hero banners, Pick-Up / Drop-Off scheduling bar, horizontally scrollable mobile Popular Car row, Recommendation Car grid, and shared header/footer
-- **Category (`category.html`)**:
- CSS-only collapsible mobile filter panel and desktop sidebar (Type, Capacity, and Price range slider) paired with a 9-car responsive catalog grid
-- **Car Detail (`detail.html`)**:
- Nissan GT-R feature showcase with thumbnail gallery, detailed vehicle specifications, customer reviews section, and Recent / Recommendation car rows
-- **Payment (`payment.html`)**:
- 4-step checkout layout (Billing Info, Rental Info, Payment Method radio cards for Credit Card / PayPal / Bitcoin, and Confirmation checkboxes) alongside a Rental Summary card
-- **Admin Dashboard (`dashboard.html`)**:
- Sidebar navigation menu, Details Rental card with route map and schedule breakdown, Top 5 Car Rental donut chart with HTML/CSS legend, and Recent Transactions list
-- **Zero-JS Interactions**:
- CSS-only mobile navigation drawer (`#nav-toggle`), hover/focus header notification dropdown, and interactive favorite heart checkboxes on car cards
+### 1. Home (`index.html`)
+
+- Two promotional hero banners.
+- Pick-Up and Drop-Off scheduling section.
+- Horizontally scrollable Popular Cars section on mobile.
+- Recommended Cars grid.
+- Shared header and footer.
+
+### 2. Category (`category.html`)
+
+- CSS-only collapsible filter panel on mobile.
+- Desktop filter sidebar.
+- Vehicle type, seating capacity, and price range filters.
+- Responsive vehicle catalog displaying nine cars.
+
+### 3. Car Details (`detail.html`)
+
+- Nissan GT-R featured vehicle showcase.
+- Vehicle image gallery with thumbnails.
+- Detailed vehicle specifications.
+- Customer reviews section.
+- Recent Cars and Recommended Cars sections.
+
+### 4. Payment (`payment.html`)
+
+- Four-step rental checkout layout:
+  - Billing Information.
+  - Rental Information.
+  - Payment Method.
+  - Confirmation.
+- Payment options for Credit Card, PayPal, and Bitcoin.
+- Rental Summary card.
+
+### 5. Admin Dashboard (`dashboard.html`)
+
+- Sidebar navigation.
+- Rental Details card with route map and schedule breakdown.
+- Top 5 Car Rentals donut chart with an HTML/CSS legend.
+- Recent Transactions section.
+
+### 6. CSS-Only Interactions
+
+- Mobile navigation drawer using the `#nav-toggle` checkbox.
+- Header notification dropdown using hover and focus states.
+- Interactive favorite heart controls using checkbox inputs.
+- No JavaScript required.
 
 ---
 
 ## 📷 Screenshots
 
-![alt text](<assets/images/Screenshot From 2026-12-12 04-07-16.png>)
+The following screenshots showcase the different pages and responsive layouts of the Morent project.
 
-![alt text](<assets/images/Screenshot From 2026-12-12 04-08-40.png>)
+![Morent Screenshot 1](assets/images/Screenshot%20From%202026-12-12%2004-07-16.png)
 
-![alt text](<assets/images/Screenshot From 2026-12-12 04-09-17.png>)
+![Morent Screenshot 2](assets/images/Screenshot%20From%202026-12-12%2004-08-40.png)
 
-![alt text](<assets/images/Screenshot From 2026-12-12 04-09-54.png>)
+![Morent Screenshot 3](assets/images/Screenshot%20From%202026-12-12%2004-09-17.png)
 
-![alt text](<assets/images/Screenshot From 2026-12-12 04-10-20.png>)
+![Morent Screenshot 4](assets/images/Screenshot%20From%202026-12-12%2004-09-54.png)
+
+![Morent Screenshot 5](assets/images/Screenshot%20From%202026-12-12%2004-10-20.png)
 
 ---
 
-## ⚙ Installation & Setup
+## ⚙️ Installation and Setup
 
-Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/yourusername/morent-car-rental.git
 cd morent-car-rental
 ```
 
-Option 1 — Open directly in your browser (static HTML/CSS):
+### 2. Open the Project
 
-Open `index.html` with a local static server (such as VS Code Live Server) or directly in a browser.
+You can open `index.html` directly in your browser or use a local development server, such as the VS Code Live Server extension.
 
-Option 2 — Run with Vite dev server:
+### 3. Run with Vite (Optional)
+
+If the project includes a Vite configuration and the required npm scripts, install the dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Build for static deployment:
+### 4. Build for Deployment
 
 ```bash
 npm run build
@@ -100,33 +146,40 @@ npm run build
 
 ## 🧠 Challenges Faced
 
-- **CSS-Only Interactive Controls**: Implementing the mobile hamburger menu, collapsible category filter sidebar, and favorite heart toggles without a single line of JavaScript using hidden checkbox inputs and `:checked ~` sibling selectors.
-- **Cross-Breakpoint Grid Consistency**: Matching the Figma mobile horizontal scroll behavior on Popular Cars and compact side-by-side layout on Recommendation Cars while transitioning cleanly to 2-, 3-, and 4-column CSS Grids on tablet and desktop without horizontal page overflow at `320px`.
-- **Transparent Studio Car Assets**: Removing solid studio backgrounds cleanly from white and metallic car photography so vehicles blend naturally onto both blue hero banners and white cards.
+- **CSS-Only Interactive Controls:** Implementing the mobile navigation menu, collapsible category filters, and favorite heart controls without JavaScript. This involved using hidden checkbox inputs and the `:checked ~` sibling selector.
+- **Responsive Grid Consistency:** Recreating the Figma mobile layout, including horizontally scrollable Popular Cars and compact Recommended Cars sections, while transitioning to two-, three-, and four-column CSS Grid layouts on larger screens.
+- **Preventing Horizontal Overflow:** Ensuring the layout remains responsive and avoids unwanted horizontal scrolling on screens as small as 320px.
+- **Transparent Car Images:** Preparing car images with transparent backgrounds so that white and metallic vehicles blend naturally into blue hero banners and white car cards.
 
 ---
 
 ## 📚 What I Learned
 
-- Structuring a multi-page static website with clean semantic HTML5 (`header`, `nav`, `main`, `section`, `article`, `aside`, `footer`)
-- Building scalable design tokens with CSS custom properties (`:root`) and a single shared stylesheet (`/styles/style.css`)
-- Applying mobile-first CSS with `min-width` media queries (`768px` and `1024px+`) using Flexbox and CSS Grid without relying on any frameworks
-- Organizing reusable component classes (`.car-card`, `.booking-card`, `.site-header`, `.site-footer`) across five distinct pages
+- How to structure a multi-page site using semantic HTML5 elements such as `header`, `nav`, `main`, `section`, `article`, `aside`, and `footer`.
+- How to create reusable design tokens using CSS custom properties in `:root`.
+- How to organize a shared CSS file for multiple pages.
+- How to build responsive, mobile-first layouts using Flexbox, CSS Grid, and media queries.
+- How to create reusable components such as `.car-card`, `.booking-card`, `.site-header`, and `.site-footer`.
+- How to use Git and GitHub for version control and collaborative development.
 
 ---
 
 ## 🚀 Future Improvements
 
-- Add interactive client-side filtering by vehicle type, seating capacity, and max daily price
-- Implement live image gallery switching on `detail.html` and dynamic rental day price calculation on `payment.html`
-- Connect the admin dashboard and booking forms to a backend API and database
-- Add light/dark theme switching via CSS variables and `prefers-color-scheme`
+- Add interactive filtering by vehicle type, seating capacity, and maximum daily rental price.
+- Implement dynamic image gallery switching on the car details page.
+- Add automatic rental price calculations based on the selected rental period.
+- Connect the booking forms and admin dashboard to a backend API and database.
+- Introduce light and dark themes using CSS custom properties and `prefers-color-scheme`.
+- Add user authentication and booking management features.
 
 ---
 
 ## 👨🏽‍💻 Author
 
-[mecalyluther64@gmail.com](mailto:mecalyluther64@gmail.com)
+Mecaly Luther
+
+Email: [mecalyluther64@gmail.com](mailto:mecalyluther64@gmail.com)
 
 Junior Developer | Software Engineering
 
@@ -134,4 +187,4 @@ Currently improving my frontend development skills through Rebase Code Camp.
 
 **Personal Motto:** Disability is not inability.
 
-Based in Cameroon.
+Based in Cameroon 🇨🇲
